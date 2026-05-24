@@ -1,0 +1,39 @@
+Simulador de Compatibilidade para Vagas Front-end Júnior
+
+Descrição do Projeto
+O Simulador de Compatibilidade para Vagas Front-end Júnior é um mini-projeto desenvolvido com o objetivo de simular um processo simples de análise entre o perfil de um candidato e os requisitos de vagas da área de desenvolvimento front-end.
+
+A proposta do projeto é aproximar o aprendizado de uma situação real do mercado de tecnologia, permitindo analisar habilidades técnicas, comparar requisitos exigidos pelas vagas e calcular o nível de compatibilidade entre candidato e empresa.
+
+Além de praticar lógica de programação e conceitos fundamentais de JavaScript, o projeto também reforça a importância da organização profissional durante o desenvolvimento de software, utilizando ferramentas e metodologias amplamente aplicadas no mercado, como Git, GitHub, Git Flow e Kanban.
+
+O sistema funciona através do cadastro de informações do candidato e dos requisitos de uma vaga. A partir desses dados, a aplicação realiza comparações entre as habilidades informadas e calcula um percentual de aderência, além de identificar quais competências ainda precisam ser desenvolvidas.
+
+Durante o desenvolvimento deste projeto, são aplicados diversos conceitos importantes da programação, incluindo:
+
+lógica de programação;
+tipos de dados;
+condicionais;
+operadores;
+escopo;
+laços de repetição;
+funções;
+arrow functions;
+arrays;
+métodos de array;
+objetos;
+classes;
+construtores;
+uso de this;
+callbacks;
+closures;
+Promises;
+async/await.
+
+Além disso, o projeto também incentiva boas práticas de desenvolvimento e versionamento de código, utilizando:
+Git e GitHub;
+GitHub Desktop;
+Git Flow;
+organização de tarefas com Kanban.
+
+O objetivo principal é criar uma aplicação simples, mas que represente um cenário próximo ao cotidiano de processos seletivos na área de tecnologia, permitindo praticar tanto habilidades técnicas quanto organização de projeto e fluxo de desenvolvimento.
